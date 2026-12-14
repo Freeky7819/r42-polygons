@@ -1,0 +1,255 @@
+{
+ "polygons": [
+  {
+   "n": 3,
+   "m": 3,
+   "verts": 9,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 9,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": null,
+   "passes": true
+  },
+  {
+   "n": 3,
+   "m": 4,
+   "verts": 12,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 12,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": null,
+   "passes": true
+  },
+  {
+   "n": 3,
+   "m": 5,
+   "verts": 15,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 15,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": null,
+   "passes": true
+  },
+  {
+   "n": 3,
+   "m": 6,
+   "verts": 18,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 18,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": null,
+   "passes": true
+  },
+  {
+   "n": 3,
+   "m": 7,
+   "verts": 21,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 21,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": null,
+   "passes": true
+  },
+  {
+   "n": 3,
+   "m": 8,
+   "verts": 24,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 24,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": null,
+   "passes": true
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "verts": 24,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 16,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 5.0,
+   "passes": true
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "verts": 60,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 20,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 5.042572,
+   "passes": true
+  },
+  {
+   "n": 4,
+   "m": 6,
+   "verts": 141,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 24,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 5.25,
+   "passes": true
+  },
+  {
+   "n": 4,
+   "m": 7,
+   "verts": 234,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 28,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 5.337992,
+   "passes": true
+  },
+  {
+   "n": 4,
+   "m": 8,
+   "verts": 327,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 32,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 5.5,
+   "passes": true
+  },
+  {
+   "n": 5,
+   "m": 5,
+   "verts": 128,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 25,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 6.236068,
+   "passes": true
+  },
+  {
+   "n": 5,
+   "m": 6,
+   "verts": 413,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 30,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 5.995615,
+   "passes": true
+  },
+  {
+   "n": 5,
+   "m": 7,
+   "verts": 613,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 35,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 6.25121,
+   "passes": true
+  },
+  {
+   "n": 5,
+   "m": 8,
+   "verts": 767,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 40,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 6.383956,
+   "passes": true
+  },
+  {
+   "n": 6,
+   "m": 6,
+   "verts": 346,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 36,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 7.0,
+   "passes": true
+  },
+  {
+   "n": 6,
+   "m": 7,
+   "verts": 977,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 42,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 6.726284,
+   "passes": true
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "verts": 1142,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 48,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 6.84099,
+   "passes": true
+  },
+  {
+   "n": 7,
+   "m": 7,
+   "verts": 765,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 49,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 7.493959,
+   "passes": true
+  },
+  {
+   "n": 7,
+   "m": 8,
+   "verts": 1469,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 56,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 7.224486,
+   "passes": true
+  },
+  {
+   "n": 8,
+   "m": 8,
+   "verts": 1216,
+   "max": 9.0,
+   "target": 9.0,
+   "n_maximizers": 64,
+   "all_maximizers_in_P": true,
+   "largest_outside_P": 7.828427,
+   "passes": true
+  }
+ ],
+ "balls": [
+  {
+   "d": 2,
+   "product": 9,
+   "a0_b0_C_identity": 9,
+   "passes": false
+  },
+  {
+   "d": 3,
+   "product": 16,
+   "a0_b0_C_identity": 28,
+   "passes": false
+  },
+  {
+   "d": 4,
+   "product": 25,
+   "a0_b0_C_identity": 65,
+   "passes": false
+  }
+ ]
+}
