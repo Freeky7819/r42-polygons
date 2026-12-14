@@ -38,6 +38,7 @@ n, m ≥ 4, including different polygons (n ≠ m). The case n = m = 4 is Blore'
 | `numerics/` | LP checks of the norm bound (n = 4…8) and of the frame criterion (n, m = 3…8, balls) |
 | `RELATED_WORK.md` | literature search, its scope, and how the result sits relative to F12 |
 | `AI_USE.md` | how AI systems were used |
+| `CITATION.cff` | how to cite |
 
 ## Lean statements
 
@@ -85,11 +86,11 @@ Build time with a warm Mathlib cache: about 1 minute for the module.
 
 ## Authors and credits
 
-Author: **[to be confirmed by the repository owner]**.
+Author: **Damjan Žakelj** (GitHub: Freeky7819), independent researcher, Ljubljana, Slovenia.
 The proof method (tight frame plus an enclosing ball touching only at pure products, closed by the
 singular-value inequality σ² + σ⁻² ≥ 2) is Blore's, transferred here from cubes to polygons.
 See `AI_USE.md` for the role of AI systems.
 
 ## License
 
-[to be chosen by the repository owner]
+Apache License 2.0 (see `LICENSE`), for code, proofs and text.

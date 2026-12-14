@@ -1,7 +1,7 @@
 # Use of AI systems
 
 Generative AI was used substantially. The research direction, the questions and the decision to
-pursue this problem came from the human author. The roles were:
+pursue this problem came from the human author, Damjan Žakelj. The roles were:
 
 - **Claude (Anthropic):** connected the author's ideas to the mathematics; derived the invariant
   metric and the norm threshold κ*(n) for identical polygons; wrote the blind test prompts,

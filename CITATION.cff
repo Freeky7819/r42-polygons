@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Reversible dynamics of composites of two regular polygon systems"
+authors:
+  - family-names: "Žakelj"
+    given-names: "Damjan"
+date-released: 2026-12-14
+license: Apache-2.0
+repository-code: "https://github.com/Freeky7819/r42-polygons"
