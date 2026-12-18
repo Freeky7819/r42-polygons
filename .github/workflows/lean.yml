@@ -1,0 +1,51 @@
+name: Lean CI
+
+on:
+  push:
+    branches: [main, ci]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        shell: bash
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: prepovedano
+        run: |
+          status=0
+          grep -nE '\b(sorry|admit|native_decide|opaque)\b|^[[:space:]]*axiom\b' ./*.lean || status=$?
+          # Only exit code 1 means no matches. A read error must fail CI too.
+          test "$status" -eq 1
+
+      - name: izjave
+        run: |
+          printf '%s  R42Statement.lean\n' "$(cat SHA256.txt)" | sha256sum --check --strict
+
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          lake-package-directory: lean
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: false
+
+      - name: Mathlib cache
+        run: |
+          lake exe cache get || echo "::warning::Cache unavailable. Lake will build missing dependencies from source."
+
+      - name: Build
+        run: lake build
+
+      - name: aksiomi
+        run: lake env lean Audit.lean | python3 ../ci/check_axioms.py

@@ -1,5 +1,7 @@
 # Reversible dynamics of composites of two regular polygon systems
 
+[![Lean CI](https://github.com/Freeky7819/r42-polygons/actions/workflows/lean.yml/badge.svg)](https://github.com/Freeky7819/r42-polygons/actions/workflows/lean.yml)
+
 **Result.** Let A be a regular n-gon state space and B a regular m-gon state space (generalized
 probabilistic theories), with n, m ≥ 4. For *every* composite K of A and B, from the minimal to the
 maximal tensor product, with no convexity or closedness assumed, every reversible linear map of K is
@@ -64,13 +66,19 @@ theorem triangle_nontrivial (m : ℕ) (hm : 4 ≤ m) :
 Note: `IsEffect` is the whole dual cone (no upper bound 1); this does not change `maxProd`, which
 is defined by positivity alone.
 
-## Reproduce
+## Reproducing
 
-```sh
+Run from the repository root with Bash, elan, Python 3 and GNU `sha256sum`.
+Elan reads `lean/lean-toolchain`. The frozen digest covers all of `R42Statement.lean`.
+Lake builds missing dependencies from source if the Mathlib cache is unavailable.
+
+```bash
+set -eo pipefail
 cd lean
-lake exe cache get
+printf '%s  R42Statement.lean\n' "$(cat SHA256.txt)" | sha256sum --check --strict
+lake exe cache get || echo "Continuing without the Mathlib cache"
 lake build
-lake env lean Audit.lean     # prints the axioms
+lake env lean Audit.lean | python3 ../ci/check_axioms.py
 ```
 
 Build time with a warm Mathlib cache: about 1 minute for the module.
